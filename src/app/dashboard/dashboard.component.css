@@ -1,0 +1,83 @@
+.page {
+  color: white;
+  padding: 0 1rem;
+  background: #f1f5f9;
+}
+
+.page__box {
+  min-height: 120px;
+  background: #1e293b;
+  margin: 0 -1rem;
+  font-size: 36px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.page__content {
+  min-height: calc(100vh - 178px);
+  border-radius: 10px;
+  margin-top: -2rem;
+  background: white;
+  color: black;
+  font-size: 2rem;
+  display: flex;
+  align-items: flex-start;  /* Align items to the start (top) */
+  justify-content: flex-start;  /* Align items to the start (left) */
+  padding: 1rem; /* Add padding for spacing */
+  text-align: left;
+}
+
+.page__content-data {
+  display: flex;
+  justify-content: space-between; /* Spread items across the container */
+  width: 100%; /* Ensure the content data container spans the full width */
+}
+
+.data-box-container {
+  display: flex;
+  flex-direction: column;
+}
+
+.data-box {
+  background: #2c3344;
+  border: 1px solid #2c3344;
+  border-radius: 10px;
+  padding: 1rem;
+  margin: 0.5rem 0;
+  width: 200px;
+  text-align: center;
+}
+
+.data-box h3 {
+  margin: 0;
+  font-size: 1.2rem;
+  color: #f2f5f7;
+}
+
+.data-box p {
+  margin: 0.5rem 0 0;
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #f2f5f7;
+}
+
+.data-box-image {
+  width: 30px;  /* Reduce the width */
+  height: auto;
+  margin-bottom: 0.5rem;
+}
+
+
+
+
+.video-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* Centers the videos horizontally */
+  gap: 20px; /* Adds space between the videos */
+}
+
+.video-container video {
+  margin-bottom: 20px; /* Adds space below each video */
+}

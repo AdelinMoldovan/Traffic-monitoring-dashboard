@@ -1,0 +1,54 @@
+<div class="container-fluid page">
+  <div class="d-flex page__box p-3 mt-2">Dashboard</div>
+  <div class="page__content shadow p-3 position-relative">
+      <div class="page__content-data">
+          <div class="data-box-container">
+              <div class="data-box">
+                  <img src="../../assets/car.png" alt="Car" class="data-box-image">
+                  <h3>Number of Cars</h3>
+                  <p id="num-cars">{{ numberOfCars }}</p>
+                  <!--<p id="num-cars">8</p> Placeholder for the number of cars -->
+              </div>
+              <div class="data-box">
+                  <img src="../../assets/box-truck.png" alt="Truck" class="data-box-image">
+                  <h3>Number of Trucks</h3>
+                  <p id="num-trucks">{{ numberOfTrucks }}</p>
+                  <!--  <p id="num-trucks">2</p> Placeholder for the number of trucks -->
+              </div>
+              <div class="data-box">
+                <img src="../../assets/speed.png" alt="Speed" class="data-box-image">
+                <h3>Average Speed</h3>
+                <p id="avg-speed">{{ averageSpeed }} km/h</p>
+
+                <!-- <p id="avg-speed">104.75 km/h</p> Placeholder for the average speed -->
+            </div>
+            <div class="data-box">
+                <img src="../../assets/right-arrow.png" alt="Speed" class="data-box-image">
+                <h3>Vehicles In</h3>
+                <p id="vehicles-in">{{ vehiclesIn }}</p>
+                <!--  <p id="vehicles-in">7</p> Placeholder for vehicles in -->
+            </div>
+            <div class="data-box">
+                <img src="../../assets/arrow.png" alt="Speed" class="data-box-image">
+                <h3>Vehicles Out</h3>
+                <p id="vehicles-out">{{ vehiclesOut }}</p>
+                <!-- <p id="vehicles-out">3</p>  Placeholder for vehicles out -->
+            </div>
+          </div>
+          <div class="video-container" style="display: flex; flex-direction: column; align-items: center; gap: 20px;">
+              <video width="600" controls style="margin-bottom: 20px;">
+                  <source src="../../assets/vehicles_annotated_final.mp4" type="video/mp4">
+                  Your browser does not support the video tag.
+              </video> 
+              <!--<video width="600" controls style="margin-bottom: 20px;">
+                <source [src]="videoUrl" type="video/mp4">
+                Your browser does not support the video tag.
+              </video>-->
+              <video width="600" controls style="margin-bottom: 20px;">
+                  <source src="../../assets/vehiclesmp4.mp4" type="video/mp4">
+                  Your browser does not support the video tag.
+              </video>
+          </div>
+      </div>
+  </div>
+</div>

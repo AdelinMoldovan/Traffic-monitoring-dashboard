@@ -21,6 +21,9 @@ The dashboard communicates with the backend through REST APIs, allowing users to
 
 ---
 
+<img width="1058" height="609" alt="app-frontend" src="https://github.com/user-attachments/assets/e7b174cf-ee2a-4e48-ade0-57abc5c99d8b" />
+
+
 ## Technologies
 
 - Angular
